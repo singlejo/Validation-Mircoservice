@@ -70,5 +70,3 @@ Storage-->>Validation API: Confirmation
 
 Validation API-->>MS: HTTP Response (JSON)
 # Validation-Mircoservice
-# Validation-Mircoservice
-# Validation-Mircoservice
